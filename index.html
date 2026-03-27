@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FUTCHOICE - Vive el Fútbol</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0b0f1a,#111827,#0f172a);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(15px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#22c55e;
+    letter-spacing:2px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:25px;
+    font-weight:500;
+    position:relative;
+    transition:0.3s;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#22c55e;
+    bottom:-5px;
+    left:0;
+    transition:0.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:url("https://images.unsplash.com/photo-1508098682722-e99c43a406b2") center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    position:relative;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.65);
+}
+
+.hero-content{
+    position:relative;
+    max-width:800px;
+    animation:fadeUp 1.5s ease;
+}
+
+.hero h1{
+    font-size:60px;
+    font-weight:700;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:20px;
+    opacity:0.9;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 40px;
+    border-radius:50px;
+    background:#22c55e;
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    font-size:18px;
+    transition:0.3s;
+    box-shadow:0 0 20px rgba(34,197,94,0.7);
+}
+
+.btn:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 40px rgba(34,197,94,1);
+}
+
+/* SECCIONES */
+
+.section{
+    padding:100px 60px;
+    text-align:center;
+}
+
+.section h2{
+    font-size:40px;
+    margin-bottom:60px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+.card{
+    width:300px;
+    padding:40px 30px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(20px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.5);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-15px) scale(1.05);
+}
+
+.card h3{
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+.card p{
+    margin:10px 0;
+    opacity:0.85;
+}
+
+/* PLAN DESTACADO */
+
+.popular{
+    border:2px solid #22c55e;
+    box-shadow:0 0 30px rgba(34,197,94,0.8);
+    transform:scale(1.1);
+}
+
+/* FOOTER */
+
+footer{
+    padding:40px;
+    text-align:center;
+    background:#0b0f1a;
+    font-size:14px;
+    opacity:0.7;
+}
+
+/* ANIMACIÓN */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+    header{
+        padding:20px;
+    }
+    .hero h1{
+        font-size:40px;
+    }
+    .section{
+        padding:80px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">⚽ FUTCHOICE</div>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="planes.html">Planes</a>
+        <a href="contactanos.html">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Vive el Fútbol Sin Límites</h1>
+        <p> Plataforma de streaming, únicamente especializada en el fútbol, 
+con ofertas únicas y específicas para cada usuario, con el objetivo de reducir el gasto excesivo que tiene ver el fútbol a día de hoy.
+</p>
+        <a href="planes.html" class="btn">Empieza Ahora</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>¿Por qué FUTCHOICE?</h2>
+    <div class="cards">
+        <div class="card">
+            <h3> 💰 Paga solo por lo que quieres ver</h3>
+            <p>La plataforma con las ofertas más personalizadas.</p>
+        </div>
+        <div class="card">
+            <h3>📺 Calidad Full HD</h3>
+            <p>Transmisión fluida y sin cortes en todos tus dispositivos.</p>
+        </div>
+        <div class="card">
+            <h3>🌍 Acceso Total</h3>
+            <p>Disfruta desde cualquier lugar del mundo.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Planes Disponibles</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>OFERTAS POR EQUIPO</h3>
+            <p>- Escoge el equipo que más te guste</p>
+            <p>- Si tu lo deseas, puedes ver más de 1 equipo a la vez</p>
+            <p>- HD</p>
+            <a href="ofertasxequipo.html" class="btn">Elegir</a>
+        </div>
+
+        <div class="card">
+            <h3>OFERTAS POR COMPETICIÓN</h3>
+            <p>- Escoge la competición que más te guste</p>
+            <p>- Si tu lo deseas, puedes ver más de 1 competición a la vez</p>
+            <p>- HD</p>
+            <a href="ofertasxcompeticion.html" class="btn">Elegir</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 FUTCHOICE - Plataforma de Streaming Deportivo
+</footer>
+
+</body>
+</html>

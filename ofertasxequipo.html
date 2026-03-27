@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FUTCHOICE - Ofertas por Equipo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0b0f1a,#111827,#0f172a);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(15px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#22c55e;
+    letter-spacing:2px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:25px;
+    font-weight:500;
+    position:relative;
+    transition:0.3s;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#22c55e;
+    bottom:-5px;
+    left:0;
+    transition:0.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+/* SECCIONES */
+
+.section{
+    padding:100px 60px;
+    text-align:center;
+}
+
+.section h2{
+    font-size:40px;
+    margin-bottom:60px;
+}
+
+.section p{
+    font-size:18px;
+    line-height:1.6;
+    margin-bottom:20px;
+    max-width:800px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+/* FOOTER */
+
+footer{
+    padding:40px;
+    text-align:center;
+    background:#0b0f1a;
+    font-size:14px;
+    opacity:0.7;
+}
+
+/* ANIMACIÓN */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+    header{
+        padding:20px;
+    }
+    .section{
+        padding:80px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">⚽ FUTCHOICE</div>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="planes.html">Planes</a>
+        <a href="contactanos.html">Contacto</a>
+    </nav>
+</header>
+
+<section class="section">
+    <h2>Ofertas por Equipo</h2>
+    <p>El pago por equipo es una oferta en la que el usuario paga una oferta en base a los partidos que juega el equipo. En esta oferta hay una particularidad, y es que al haber competiciones con fases eliminatorias, hemos decidido que el pago sea mensual, de esta manera evitando que si tu equipo sale eliminado, no sigas pagando. (el pago mensual solamente es en competiciones con fases eliminatorias, el caso de la liga local de su país, es un pago anual, al tener no haber riesgo de que tu equipo sea eliminado.)</p>
+    <p>Si tu lo deseas puedes usar esta oferta con mas de un equipo. Logicamente el precio subirá.</p>
+</section>
+
+<footer>
+    © 2026 FUTCHOICE - Plataforma de Streaming Deportivo
+</footer>
+
+</body>
+</html></content>
